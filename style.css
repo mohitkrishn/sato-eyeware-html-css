@@ -1,0 +1,249 @@
+@font-face {
+  font-family: Beatrice_regular;
+  src: url("./fonts/Beatrice-Regular.otf");
+}
+@font-face {
+  font-family: sato02;
+  src: url("./fonts/SATO_02.otf");
+}
+@font-face {
+  font-family: sato01;
+  src: url("./fonts/SATO_01.otf");
+}
+@font-face {
+  font-family: Gtstandard;
+  src: url("./fonts/GTStandard-MRegular.otf");
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  scroll-behavior: smooth;
+}
+
+html {
+  font-size: clamp(10px, 1vw + 8px, 14px);
+}
+
+.landing-content {
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://sato-eyewear.com/cdn/shop/files/Sato_web_2_6d587b98-0b3d-49da-8afd-9e82e22ce7f0.webp?v=1742810801&width=2200");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+.landing-content .brand-name {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.landing-content .brand-name .brand-heading {
+  font-family: sato02;
+  font-size: 4rem;
+  color: #fff;
+}
+.landing-content .content {
+  padding: 0 3rem;
+  flex-grow: 1;
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+  justify-content: center;
+}
+.landing-content .content p {
+  font-family: Beatrice_regular;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.5rem;
+  color: #fff;
+  word-spacing: 4px;
+}
+.landing-content .content h2 {
+  display: inline-block;
+  font-family: sato02;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.product-showcase-ss25 {
+  width: 100%;
+  padding: 0 3rem;
+  display: flex;
+  flex-direction: column;
+}
+.product-showcase-ss25 .title-ss25 {
+  padding: 10rem 0 5rem 0;
+}
+.product-showcase-ss25 .title-ss25 h1 {
+  font-family: sato02;
+  font-size: 3rem;
+  text-align: center;
+}
+.product-showcase-ss25 .avior-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-showcase-ss25 .avior-container .avior-t {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-showcase-ss25 .avior-container .avior-t .logo-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.product-showcase-ss25 .avior-container .avior-t .logo-text span {
+  display: none;
+}
+.product-showcase-ss25 .avior-container .avior-t .logo-text img {
+  width: 3.5rem;
+}
+.product-showcase-ss25 .avior-container .avior-t .logo-text h1 {
+  font-family: sato02;
+  font-size: 4.5rem;
+  line-height: 4rem;
+}
+.product-showcase-ss25 .avior-container .avior-t .para-avior {
+  padding: 1rem 0;
+}
+.product-showcase-ss25 .avior-container .avior-t .para-avior p {
+  font-family: Beatrice_regular;
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.45rem;
+  word-spacing: 1.9px;
+}
+.product-showcase-ss25 .avior-container .image-sec {
+  width: 100%;
+  padding: 1.5rem 0;
+}
+.product-showcase-ss25 .avior-container .image-sec img {
+  width: 100%;
+}
+
+.product-section {
+  width: 100%;
+  padding: 0 3rem 2rem 3rem;
+}
+.product-section .product-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.product-section .product-container .product-card {
+  width: 100%;
+  max-width: 30rem;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.product-section .product-container .product-card img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: all cubic-bezier(0.19, 1, 0.22, 1) 0.3s;
+}
+.product-section .product-container .product-card img:hover {
+  opacity: 0.5;
+}
+
+footer {
+  width: 100%;
+  padding: 2.5rem 3rem;
+}
+footer ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+footer ul li {
+  list-style: none;
+  padding: 0.5rem 0;
+  font-family: sato02;
+  font-weight: 900;
+}
+footer ul input {
+  padding: 0.25rem 0.5rem;
+  outline: none;
+  text-align: center;
+  font-family: sato01;
+  color: #000;
+}
+
+@media (min-width: 900px) {
+  .landing-content {
+    background-image: url("https://sato-eyewear.com/cdn/shop/files/homepage-acetate.webp?v=1742809517&width=2200");
+  }
+  .landing-content .content {
+    padding: 0 10rem;
+    gap: 1rem;
+  }
+  .landing-content .content p {
+    font-size: 0.9rem;
+    max-width: 600px;
+    line-height: 1.2rem;
+  }
+  .landing-content .content h2 {
+    font-size: 0.9rem;
+  }
+  .product-showcase-ss25 {
+    padding: 0 8rem;
+  }
+  .product-showcase-ss25 .avior-container {
+    flex-direction: row-reverse;
+  }
+  .product-showcase-ss25 .avior-container .avior-t {
+    justify-content: center;
+  }
+  .product-showcase-ss25 .avior-container .avior-t .logo-text h1 {
+    font-size: 6rem;
+  }
+  .product-showcase-ss25 .avior-container .avior-t .logo-text span {
+    display: inline-block;
+    height: 20rem;
+    width: 1px;
+    background-color: #000;
+  }
+  .product-showcase-ss25 .avior-container .avior-t .para-avior {
+    padding: 1.5rem 0 1rem 7rem;
+  }
+  .product-showcase-ss25 .avior-container .avior-t .para-avior p {
+    font-size: 0.75rem;
+    line-height: 1.2rem;
+    word-spacing: 5px;
+    text-align: left;
+  }
+  .product-section {
+    padding: 3.5rem 8rem;
+  }
+  .product-section .product-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(auto, 1fr);
+  }
+  .product-section .product-container .product-card {
+    width: 100%;
+    max-width: 30rem;
+  }
+  footer {
+    padding: 2.5rem 8rem;
+  }
+  footer ul {
+    flex-direction: row;
+    justify-content: space-between;
+    row-gap: 2rem;
+  }
+}/*# sourceMappingURL=style.css.map */
